@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Farmify</string>
+
+    <string name="navigation_drawer_open"></string>
+    <string name="navigation_drawer_close"></string>
+
+
+</resources>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "908714103770",
+    "firebase_url": "https://agro--mart-db-default-rtdb.firebaseio.com",
+    "project_id": "agro--mart-db",
+    "storage_bucket": "agro--mart-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:908714103770:android:c6668d7e3460d49060e6e3",
+        "android_client_info": {
+          "package_name": "com.example.agroomart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVOlOjXPJE2LgKHT7FR56Tc0l-2qvnHVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
